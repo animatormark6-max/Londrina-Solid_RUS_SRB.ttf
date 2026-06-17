@@ -1,0 +1,1 @@
+# Londrina-Solid_RUS_SRB.ttf
